@@ -1,0 +1,261 @@
+/* ================= RESET ================= */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:#f8fafc;
+color:#1e293b;
+text-align:center;
+}
+
+/* ================= HEADER ================= */
+header{
+padding:30px;
+}
+
+.neon-logo{
+width:120px;
+border-radius:12px;
+border:1px solid #e2e8f0;
+}
+
+.neon-title{
+font-size:38px;
+margin-top:10px;
+font-weight:bold;
+color:#2563eb;
+}
+
+.tagline{
+color:#64748b;
+font-size:15px;
+}
+
+/* ================= NAV ================= */
+nav{
+display:flex;
+justify-content:center;
+gap:15px;
+padding:15px;
+background:white;
+border-bottom:1px solid #e2e8f0;
+}
+
+nav a{
+color:#1e293b;
+text-decoration:none;
+padding:8px 16px;
+border:1px solid #e2e8f0;
+border-radius:10px;
+transition:.3s;
+}
+
+nav a:hover{
+background:#2563eb;
+color:white;
+}
+
+/* ================= FORM ================= */
+form{
+background:white;
+width:85%;
+margin:40px auto;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+form h2{
+grid-column:1/-1;
+font-size:24px;
+margin-bottom:10px;
+}
+
+/* group */
+form div{
+display:flex;
+flex-direction:column;
+text-align:right;
+}
+
+/* input */
+input{
+padding:14px;
+border-radius:12px;
+border:1px solid #e2e8f0;
+background:#f1f5f9;
+transition:.3s;
+}
+
+input:focus{
+background:white;
+border-color:#2563eb;
+box-shadow:0 0 6px rgba(37,99,235,.3);
+}
+
+/* button */
+form button{
+grid-column:1/-1;
+width:60%;
+margin:auto;
+height:50px;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,#2563eb,#7c3aed);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+form button:hover{
+transform:scale(1.05);
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+/* ================= TITLE ================= */
+.main-title{
+margin:40px 0 10px;
+font-size:28px;
+}
+
+/* ================= CARDS ================= */
+.cars-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+padding:30px;
+}
+
+/* CARD */
+.card{
+width:280px;
+background:white;
+border-radius:20px;
+padding:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 15px 30px rgba(0,0,0,.1);
+}
+
+/* subtle glow */
+.card::after{
+content:"";
+position:absolute;
+bottom:15px;
+left:50%;
+transform:translateX(-50%);
+width:120px;
+height:20px;
+background:radial-gradient(circle,rgba(37,99,235,.3),transparent);
+filter:blur(15px);
+}
+
+/* IMAGE */
+.car-img{
+width:100%;
+height:180px;
+object-fit:contain;
+transition:.4s;
+}
+
+.card:hover .car-img{
+transform:scale(1.1);
+}
+
+/* TEXT */
+.heading{
+font-size:18px;
+font-weight:600;
+margin-top:10px;
+}
+
+.card p{
+color:#64748b;
+margin-top:5px;
+}
+
+/* BUTTON */
+.card button{
+margin-top:12px;
+padding:12px;
+border:none;
+border-radius:12px;
+background:#22c55e;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.card button:hover{
+background:#16a34a;
+transform:scale(1.05);
+}
+
+/* ================= ABOUT ================= */
+.about{
+background:white;
+margin:40px auto;
+padding:30px;
+width:85%;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.about p{
+color:#64748b;
+}
+
+/* ================= FOOTER ================= */
+footer{
+padding:20px;
+margin-top:30px;
+border-top:1px solid #e2e8f0;
+color:#64748b;
+}
+
+/* ================= ANIMATION ================= */
+.fade-in{
+opacity:0;
+transform:translateY(50px);
+transition:all .8s ease;
+}
+
+.fade-in.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+
+form{
+grid-template-columns:1fr;
+width:95%;
+}
+
+.card{
+width:90%;
+}
+
+.neon-title{
+font-size:28px;
+}
+
+}

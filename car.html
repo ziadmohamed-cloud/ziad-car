@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>ZIAD CAR</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="fade-in">
+
+<img src="logo/car-automotive-logo-design-vector.jpg" class="neon-logo">
+
+<h1 class="neon-title">ZIAD CAR</h1>
+
+<p class="tagline"><b>أفضل معرض سيارات في مصر</b></p>
+
+</header>
+
+<!-- NAV -->
+<nav class="fade-in">
+<a href="#">الصفحة الرئيسية</a>
+<a href="#booking-form">حجز</a>
+<a href="#cars">سيارات</a>
+<a href="#about">من نحن</a>
+<a href="#">التواصل</a>
+</nav>
+
+<!-- FORM -->
+<form id="booking-form" class="fade-in">
+
+<h2>احجز عربيتك الآن</h2>
+
+<div class="form-group">
+<label>الاسم</label>
+<input class="neo-input" id="username" placeholder="ادخل اسمك" required>
+</div>
+
+<div class="form-group">
+<label>رقم الهاتف</label>
+<input class="neo-input" id="phone" placeholder="010..." required>
+</div>
+
+<div class="form-group">
+<label>نوع العربية</label>
+<input class="neo-input" id="car" placeholder="مثال: Toyota" required>
+</div>
+
+<div class="form-group">
+<label>تاريخ الاستلام</label>
+<input class="neo-input" id="pickup" type="date" required>
+</div>
+
+<div class="form-group">
+<label>تاريخ التسليم</label>
+<input class="neo-input" id="return" type="date" required>
+</div>
+
+<div class="form-group">
+<label>مكان الاستلام</label>
+<input class="neo-input" id="location" placeholder="القاهرة - الجيزة..." required>
+</div>
+
+<button type="button" onclick="sendWhatsApp()">احجز الآن</button>
+
+</form>
+
+<!-- CARS -->
+<h2 class="main-title fade-in" id="cars">السيارات المتاحة</h2>
+
+<div class="cars-container">
+
+<!-- CAR 1 -->
+<div class="card fade-in">
+<img src="عربيات/تويوتا.jpg" class="car-img">
+<h3 class="heading">Toyota Corolla</h3>
+<p>1500 جنيه / يوم</p>
+<button onclick="fillCar('Toyota Corolla')">احجز الآن</button>
+</div>
+
+<!-- CAR 2 -->
+<div class="card fade-in">
+<img src="عربيات/كيا.jpg" class="car-img">
+<h3 class="heading">Kia Sportage</h3>
+<p>1800 جنيه / يوم</p>
+<button onclick="fillCar('Kia Sportage')">احجز الآن</button>
+</div>
+
+<!-- CAR 3 -->
+<div class="card fade-in">
+<img src="عربيات/هيونداي-النترا-AD-2.jpg" class="car-img">
+<h3 class="heading">Hyundai Elantra</h3>
+<p>2000 جنيه / يوم</p>
+<button onclick="fillCar('Hyundai Elantra')">احجز الآن</button>
+</div>
+
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about fade-in">
+<h2>من نحن</h2>
+<p>نقدم خدمات تأجير سيارات بأسعار تنافسية</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="fade-in">
+© ZIAD CAR 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
